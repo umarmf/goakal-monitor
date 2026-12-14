@@ -1,6 +1,7 @@
 {
   "lastDigestDate": "2026-12-14",
-  "lastErrorAlertAt": null,
+  "lastError": "fetch failed: <urlopen error [Errno -5] No address associated with hostname>",
+  "lastErrorAlertAt": "2026-12-15T00:22:08+07:00",
   "lastHeartbeat": "2026-11-19T17:50:18+07:00",
   "prevDayDate": "2026-12-14",
   "prevDaySeats": 9,
